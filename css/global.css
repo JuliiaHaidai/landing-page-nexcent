@@ -1,0 +1,158 @@
+@import "./vars.css";
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  border: none;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+ol,
+li {
+  list-style: none;
+}
+
+img {
+  vertical-align: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: inherit;
+  font-size: inherit;
+}
+
+button,
+a {
+  padding: 0;
+  font-size: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  font-size: 16px;
+  line-height: 24px;
+  font-family: "Inter";
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 144px;
+  background-color: transparent;
+  background-clip: content-box;
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(255, 0, 0, 0.03),
+    rgba(255, 0, 0, 0.03) 74px,
+    transparent 74px,
+    transparent 98px
+  );
+  background-position: -144px 0;
+}
+
+.button {
+  background-color: var(--primary-color);
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  text-align: center;
+  border: 2px solid var(--primary-color);
+  box-sizing: border-box;
+  color: var(--white-color);
+}
+
+.button:focus {
+  border: 2px solid var(--dark-grey-color);
+}
+
+.button:active {
+  background: #388e3b;
+}
+
+.button:disabled {
+  background: var(--silver-color);
+  border: 2px solid var(---silver-color);
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 44px;
+  color: var(--dark-grey-color);
+  margin-bottom: 8px;
+}
+
+.title > span {
+  color: var(--primary-color);
+}
+
+.link-arrow {
+  padding: 8px;
+  color: var(--Brand-Primary, #4caf4f);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  display: flex;
+  justify-content: center;
+}
+
+.link-arrow span {
+  margin-right: 8px;
+}
+
+.link-arrow:hover {
+  border-bottom: 1px solid var(--primary-color);
+}
+
+.link-arrow:focus {
+  border: 1px solid var(--primary-color);
+}
+
+.link-arrow:active {
+  border: none;
+  border-bottom: 1px solid #388e3b;
+  color: #388e3b;
+}
+
+.link-arrow:disabled {
+  border: none;
+  color: var(--grey-blue-color);
+  background: var(--grey-blue-color);
+}

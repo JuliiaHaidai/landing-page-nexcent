@@ -1,0 +1,23 @@
+/*HEAD PAGINATION*/
+.splide__pagination__page {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  margin-right: 8px;
+  background: var(--primary-color);
+  opacity: 0.3;
+}
+
+.splide__pagination__page:hover {
+  opacity: 0.3;
+}
+
+.splide__pagination .is-active {
+  opacity: 1;
+  transform: none;
+  background: var(--primary-color);
+}
+
+.splide__pagination {
+  margin-bottom: 16px;
+}
